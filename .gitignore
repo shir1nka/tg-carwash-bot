@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+
+# PID file
+.bot_pid
+
+# Logs
+*.log
+
+# Backup directories
+backups/
+
+# Archives (generated Excel reports)
+archives/
+
+# IDE files
+.vscode/
+.idea/

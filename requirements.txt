@@ -1,0 +1,10 @@
+aiogram
+aiohttp
+aiosqlite
+python-dotenv
+openpyxl
+apscheduler
+bcrypt
+psutil
+pytesseract
+Pillow
